@@ -11,3 +11,11 @@ Welcome to the WIKI--repository-guide wiki!
 ### Git language training ###
 `GIT--<repo-name>`
 > used to training git language, can have a great number of fake contributions becouse of that.
+
+### Portifolio ###
+`PT--<repo-name>`
+> those apps are listed in my official portifólio. You can view and interact with them as a presentation of my skills regarding  that application
+
+### web application ###
+`WP--<repo-name>`
+> those are web app with crud and others web web features
