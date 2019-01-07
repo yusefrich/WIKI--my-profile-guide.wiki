@@ -19,3 +19,7 @@ Welcome to the WIKI--repository-guide wiki!
 ### web application ###
 `WP--<repo-name>`
 > those are web app with crud and others web web features
+
+### Games made by me ###
+`UNITY--<repo-name>`
+> those are my unity game projects, made with the unity game engine
