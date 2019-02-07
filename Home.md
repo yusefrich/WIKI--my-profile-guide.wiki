@@ -8,6 +8,10 @@ Welcome to the WIKI--repository-guide wiki!
 `UP--<repo-name>` 
 > used to store project for udacity team evaluations.
 
+### udacity study###
+`US--<repo-name>` 
+> used to store project for udacity studies and etc.
+
 ### Git language training ###
 `GIT--<repo-name>`
 > used to training git language, can have a great number of fake contributions becouse of that.
