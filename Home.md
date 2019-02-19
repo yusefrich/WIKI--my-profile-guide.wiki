@@ -8,7 +8,7 @@ Welcome to the WIKI--repository-guide wiki!
 `UP--<repo-name>` 
 > used to store project for udacity team evaluations.
 
-### udacity study###
+### udacity study ###
 `US--<repo-name>` 
 > used to store project for udacity studies and etc.
 
@@ -23,6 +23,10 @@ Welcome to the WIKI--repository-guide wiki!
 ### web application ###
 `WP--<repo-name>`
 > those are web app with crud and others web web features
+
+### Front end ###
+`JS--<repo-name>`
+> those are web pages created using javascript and other frameworks
 
 ### Games made by me ###
 `UNITY--<repo-name>`
