@@ -31,3 +31,7 @@ Welcome to the WIKI--repository-guide wiki!
 ### Games made by me ###
 `UNITY--<repo-name>`
 > those are my unity game projects, made with the unity game engine
+
+### Programing Studies projects ###
+`PS--<repo-name>`
+> those are study projects, made with multiple languages and frameworks to study them and prepare content to teach others
