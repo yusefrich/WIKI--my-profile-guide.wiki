@@ -35,3 +35,7 @@ Welcome to the WIKI--repository-guide wiki!
 ### Programing Studies projects ###
 `PS--<repo-name>`
 > those are study projects, made with multiple languages and frameworks to study them and prepare content to teach others
+
+### software application ###
+`SA--<repo-name>`
+> those are study projects, made with multiple languages and frameworks that creates and run locally software applications
