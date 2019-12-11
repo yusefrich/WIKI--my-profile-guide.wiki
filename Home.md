@@ -46,3 +46,7 @@ Welcome to the WIKI--repository-guide wiki!
 ### software application ###
 `SA--<repo-name>`
 > those are study projects, made with multiple languages and frameworks that creates and run locally software applications
+
+### mobile application ###
+`MB--<repo-name>`
+> those are projects and application made for mobile, android and ios
