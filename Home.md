@@ -24,6 +24,9 @@ Welcome to the WIKI--repository-guide wiki!
 `WP--<repo-name>`
 > those are web app with crud and others web web features
 
+`FS--<repo-name>`
+> those are full stack web applications created by me.
+
 ### Front end ###
 `JS--<repo-name>`
 > those are web pages created using javascript and other frameworks
